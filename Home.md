@@ -1,1 +1,1 @@
-* [Upgrading](google.com)
+* [Upgrading](https://github.com/nitely/Spirit#updating)
