@@ -3,14 +3,14 @@
 ## From 0.3.0 to 0.4 (UNRELEASED)
 
 > **Warning!**  
-> Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
+> Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 ...
 
 ## From 0.2+ to 0.3 (UNRELEASED)
 
 > **Warning!**  
-> Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
+> Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 .
 
@@ -43,15 +43,15 @@ Option 2, Clone:
 
 ### Migration:
 
-> $ python manage.py migrate djconfig --fake-initial  
-> $ python manage.py migrate  
-> $ python manage.py collectstatic  
-> $ python manage.py rebuild_index --noinput  # rebuild the search engine index
+    $ python manage.py migrate djconfig --fake-initial
+    $ python manage.py migrate
+    $ python manage.py collectstatic
+    $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
 ## From 0.1+ to 0.2.1
 
 > **Warning!**  
-> Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
+> Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 ### Install:
 
@@ -59,14 +59,14 @@ You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.2
 
 Option 1, PIP:
 
-> $ pip install -I django-spirit==0.2.1
+    $ pip install -I django-spirit==0.2.1
 
 Option 2, Clone:
 
-> $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this  
-> $ cd Spirit  
-> $ git checkout tags/v0.2.1  
-> $ pip install -r requirements.txt  # update the dependencies
+    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ cd Spirit
+    $ git checkout tags/v0.2.1
+    $ pip install -r requirements.txt  # update the dependencies
 
 ### Required code changes:
 
@@ -75,6 +75,6 @@ Option 2, Clone:
 
 ### Migration:
 
-> $ python manage.py migrate  
-> $ python manage.py collectstatic  
-> $ python manage.py rebuild_index --noinput  # rebuild the search engine index
+    $ python manage.py migrate
+    $ python manage.py collectstatic
+    $ python manage.py rebuild_index --noinput  # rebuild the search engine index
