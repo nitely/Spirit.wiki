@@ -50,6 +50,10 @@ Option 2, Clone:
     $ python manage.py collectstatic
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
+### Run the server & test!
+
+Start up Spirit and test everything is ok.
+
 ## From v0.1+ to v0.2.1
 
 > **Warning!**  
@@ -83,3 +87,5 @@ Option 2, Clone:
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
 ### Run the server & test!
+
+Start up Spirit and test everything is ok.
