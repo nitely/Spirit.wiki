@@ -1,13 +1,13 @@
 # Upgrading
 
-## From 0.3.0 to 0.4 (UNRELEASED)
+## From v0.3.0 to v0.4 (UNRELEASED)
 
 > **Warning!**  
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 ...
 
-## From 0.2+ to 0.3 (UNRELEASED)
+## From v0.2+ to v0.3 (UNRELEASED)
 
 > **Warning!**  
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
@@ -48,7 +48,7 @@ Option 2, Clone:
     $ python manage.py collectstatic
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
-## From 0.1+ to 0.2.1
+## From v0.1+ to v0.2.1
 
 > **Warning!**  
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
