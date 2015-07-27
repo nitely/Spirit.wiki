@@ -8,7 +8,7 @@
 
 ...
 
-## From v0.2+ to v0.3 (UNRELEASED)
+## From v0.2+ to v0.3
 
 > **Warning!**  
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.   
