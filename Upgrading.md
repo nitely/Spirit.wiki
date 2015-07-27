@@ -19,7 +19,7 @@
 > **Note**  
 > The project structure has been heavily changed, this release is just a bridge between the old structure and the new one. You won't be able to upgrade from 0.1 or 0.2 to 0.4, you will have to upgrade to 0.3 first and then upgrade to 0.4+.
 
-### Required code changes:
+### 1. Required code changes:
 
 > **Note**  
 > This is required if you have actually installed v0.1+. If you have cloned the `experimental` branch, this is not required, skip it (*install* and *migration* steps are required).
@@ -28,7 +28,7 @@
 * *If you have your own custom user model*, remove the `AbstractForumUser` from the model inheritance.
 * *If you have your own custom user model*, change the `spirit.models.AbstractUser` import to `django.contrib.auth.models.AbstractUser`.
 
-### Install:
+### 2. Install:
 
 You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.3.0), download it from [releases](https://github.com/nitely/Spirit/releases/tag/v0.3.0), or install it via PIP.
 
@@ -43,14 +43,14 @@ Option 2, Clone:
     $ git checkout tags/v0.3.0
     $ pip install -r requirements.txt  # update the dependencies
 
-### Migration:
+### 3. Migration:
 
     $ python manage.py migrate djconfig --fake-initial
     $ python manage.py migrate
     $ python manage.py collectstatic
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
-### Run the server & test!
+### 4. Run the server & test!
 
 Start up Spirit and test everything is ok.
 
