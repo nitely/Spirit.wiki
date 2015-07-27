@@ -2,24 +2,24 @@
 
 ## From 0.3.0 to 0.4 (UNRELEASED)
 
-> Warning!
+> **Warning!**  
 > Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 ...
 
 ## From 0.2+ to 0.3 (UNRELEASED)
 
-> Warning!
+> **Warning!**  
 > Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 .
 
-> Note
+> **Note**  
 > The project structure has been heavily changed, this release is just a bridge between the old structure and the new one. You won't be able to upgrade from 0.1 or 0.2 to 0.4, you will have to upgrade to 0.3 first and then you will be able to upgrade to 0.4+.
 
 ### Required code changes:
 
-> Note
+> **Note**  
 > This is required if you have actually installed v0.1+. If you have cloned the `experimental` branch, this is not required, skip it (*install* and *migration* steps are required).
 
 * Add `AUTH_USER_MODEL = 'spirit.User'` (or your custom user model) to `settings.py` (or your local settings).
@@ -50,7 +50,7 @@ Option 2, Clone:
 
 ## From 0.1+ to 0.2.1
 
-> Warning!
+> **Warning!**  
 > Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
 
 ### Install:
