@@ -60,7 +60,12 @@ Start up Spirit and test everything is ok.
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.   
 > You may want to backup your `media` folder too.
 
-### Install:
+### 1. Required code changes:
+
+* Change `url(r'^', include(urls, namespace="spirit", app_name="spirit"))`, to `url(r'^', include('spirit.urls'))`, in your `urls.py`.
+* The way settings used to import your local_settings.py has changed, check out the example provided.
+
+### 2. Install:
 
 You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.2.1), download it from [releases](https://github.com/nitely/Spirit/releases/tag/v0.2.1), or install it via PIP.
 
@@ -75,17 +80,12 @@ Option 2, Clone:
     $ git checkout tags/v0.2.1
     $ pip install -r requirements.txt  # update the dependencies
 
-### Required code changes:
-
-* Change `url(r'^', include(urls, namespace="spirit", app_name="spirit"))`, to `url(r'^', include('spirit.urls'))`, in your `urls.py`.
-* The way settings used to import your local_settings.py has changed, check out the example provided.
-
-### Migration:
+### 3. Migration:
 
     $ python manage.py migrate
     $ python manage.py collectstatic
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
-### Run the server & test!
+### 4. Run the server & test!
 
 Start up Spirit and test everything is ok.
