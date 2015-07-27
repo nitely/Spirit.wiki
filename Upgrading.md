@@ -35,8 +35,11 @@ Option 1, PIP:
 Option 2, Clone:
 
 > git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+> 
 > cd Spirit
+> 
 > git checkout tags/v0.3.0
+> 
 > pip install -r requirements.txt  # update the dependencies
 
 ### Migration:
