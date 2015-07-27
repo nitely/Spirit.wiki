@@ -32,14 +32,14 @@ You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.3
 
 Option 1, PIP:
 
-> $ pip install -I django-spirit==0.3.0
+    $ pip install -I django-spirit==0.3.0
 
 Option 2, Clone:
 
-> $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this  
-> $ cd Spirit  
-> $ git checkout tags/v0.3.0  
-> $ pip install -r requirements.txt  # update the dependencies
+    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ cd Spirit
+    $ git checkout tags/v0.3.0
+    $ pip install -r requirements.txt  # update the dependencies
 
 ### Migration:
 
