@@ -11,7 +11,9 @@
 
 > Warning!
 > Make a database backup before upgrading. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.
+
   
+
 > Note
 > The project structure has been heavily changed, this release is just a bridge between the old structure and the new one. You won't be able to upgrade from 0.1 or 0.2 to 0.4, you will have to upgrade to 0.3 first and then you will be able to upgrade to 0.4+.
 
