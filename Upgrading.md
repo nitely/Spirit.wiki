@@ -6,6 +6,11 @@
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.    
 > You may want to backup your `media` folder too.
 
+.
+
+> **Note**  
+> You won't be able to upgrade from 0.2 to 0.4, you will have to upgrade to 0.3 first and then upgrade to 0.4+.
+
 ### 1. Required code changes:
 
 * Change `AUTH_USER_MODEL = 'spirit.User'` to `AUTH_USER_MODEL = 'spirit_user.User'` in `settings.py` (or your local settings). Skip this if you installed Spirit from the *experimental* branch.
