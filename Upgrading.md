@@ -40,6 +40,7 @@ Option 2, Clone:
 
     $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
     $ cd Spirit
+    $ git fetch
     $ git checkout tags/v0.3.0
     $ pip install -r requirements.txt  # update the dependencies
 
@@ -77,6 +78,7 @@ Option 2, Clone:
 
     $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
     $ cd Spirit
+    $ git fetch
     $ git checkout tags/v0.2.1
     $ pip install -r requirements.txt  # update the dependencies
 
