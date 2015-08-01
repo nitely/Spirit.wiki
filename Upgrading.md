@@ -24,7 +24,7 @@ Option 2, Clone:
 
 ### 2. Migration:
 
-    $ python manage.py migrate --fake-initial
+    $ python manage.py migrate
     $ python manage.py collectstatic
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
 
