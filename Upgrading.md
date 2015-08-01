@@ -1,5 +1,37 @@
 # Upgrading
 
+## From v0.4.x to v0.4.x+ (minor versions)
+
+> **Warning!**  
+> Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.    
+> You may want to backup your `media` folder too.
+
+### 1. Install:
+
+You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.4.x) or install it via PIP.
+
+Option 1, PIP:
+
+    $ pip install -I django-spirit==0.4.x  # replace the x by the latest minor version
+
+Option 2, Clone:
+
+    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ cd Spirit
+    $ git fetch
+    $ git checkout origin/v0.4.x
+    $ pip install -r requirements.txt  # update the dependencies
+
+### 2. Migration:
+
+    $ python manage.py migrate --fake-initial
+    $ python manage.py collectstatic
+    $ python manage.py rebuild_index --noinput  # rebuild the search engine index
+
+### 3. Run the server & test!
+
+Start up Spirit and test everything is ok.
+
 ## From v0.3.0 to v0.4
 
 > **Warning!**  
