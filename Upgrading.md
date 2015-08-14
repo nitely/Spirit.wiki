@@ -1,6 +1,6 @@
 # Upgrading
 
-## From v0.4.x to v0.4.x+ (minor versions)
+## From v0.4.x to v0.4.x+ (patch versions)
 
 > **Warning!**  
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.    
@@ -8,18 +8,19 @@
 
 ### 1. Install:
 
-You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.4.x) or install it via PIP.
+You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.4.0), download it from [releases](https://github.com/nitely/Spirit/releases/tag/v0.4.0), or install it via PIP.
 
 Option 1, PIP:
 
-    $ pip install -I django-spirit==0.4.x  # replace the x by the latest minor version
+    $ pip install -I django-spirit==0.4.x  # replace the x by the latest patch version
 
 Option 2, Clone:
 
-    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ git clone https://github.com/nitely/Spirit.git  # if already cloned skip this
     $ cd Spirit
     $ git fetch
     $ git checkout origin/v0.4.x
+    $ git reset --hard origin/v0.4.x
     $ pip install -r requirements.txt  # update the dependencies
 
 ### 2. Migration:
@@ -32,7 +33,7 @@ Option 2, Clone:
 
 Start up Spirit and test everything is ok.
 
-## From v0.3.0 to v0.4
+## From v0.3.0 to v0.4.x
 
 > **Warning!**  
 > Make a database backup before upgrading to avoid data loss, you have been warned. Use the `pg_dump` command on PostgreSQL or `mysqldump` on MySQL. You can also create a backup running `python manage.py dumpdata --indent=4 > database.json`.    
@@ -53,14 +54,15 @@ You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.4
 
 Option 1, PIP:
 
-    $ pip install -I django-spirit==0.4.0
+    $ pip install -I django-spirit==0.4.x  # replace the x by the latest patch version
 
 Option 2, Clone:
 
-    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ git clone https://github.com/nitely/Spirit.git  # if already cloned skip this
     $ cd Spirit
     $ git fetch
-    $ git checkout tags/v0.4.0
+    $ git checkout origin/v0.4.x
+    $ git reset --hard origin/v0.4.x
     $ pip install -r requirements.txt  # update the dependencies
 
 ### 3. Migration:
@@ -103,10 +105,11 @@ Option 1, PIP:
 
 Option 2, Clone:
 
-    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ git clone https://github.com/nitely/Spirit.git  # if already cloned skip this
     $ cd Spirit
     $ git fetch
     $ git checkout tags/v0.3.0
+    $ git reset --hard tags/v0.3.0
     $ pip install -r requirements.txt  # update the dependencies
 
 ### 3. Migration:
@@ -140,10 +143,11 @@ Option 1, PIP:
 
 Option 2, Clone:
 
-    $ git clone https://github.com/nitely/Spirit.git  # if you installed Spirit by cloning skip this
+    $ git clone https://github.com/nitely/Spirit.git  # if already cloned skip this
     $ cd Spirit
     $ git fetch
     $ git checkout tags/v0.2.1
+    $ git reset --hard tags/v0.2.1
     $ pip install -r requirements.txt  # update the dependencies
 
 ### 3. Migration:
