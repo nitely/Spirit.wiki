@@ -50,7 +50,7 @@ Start up Spirit and test everything is ok.
 
 ### 2. Install:
 
-You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.4.0), download it from [releases](https://github.com/nitely/Spirit/releases/tag/v0.4.0), or install it via PIP.
+You can either clone the [repository](https://github.com/nitely/Spirit/tree/v0.4.x) or install it via PIP.
 
 Option 1, PIP:
 
