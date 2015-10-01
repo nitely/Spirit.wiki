@@ -1,1 +1,1 @@
-* [Upgrading](https://github.com/nitely/Spirit#updating)
+See right panel ---------->
