@@ -28,6 +28,7 @@ Option 2, Clone:
     $ python manage.py migrate
     $ python manage.py collectstatic
     $ python manage.py rebuild_index --noinput  # rebuild the search engine index
+    $ python manage.py createcachetable
 
 ### 3. Run the server & test!
 
