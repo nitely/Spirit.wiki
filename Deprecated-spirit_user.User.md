@@ -9,6 +9,7 @@ Make sure you have a backup of your database and follow these steps:
 * Add `AUTH_USER_MODEL = 'my_custom_user.User'` in settings.py.
 * Run `python manage.py makemigrations`, there should be new migrations in the custom user app.
 * Run `python manage.py migrate --fake-initial my_custom_user` where `my_custom_user` is the name of the custom user app.
+* Follow the upgrade steps.
 
 Required user model:
 
