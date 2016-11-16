@@ -14,6 +14,8 @@ Make sure you have a backup of your database and follow these steps:
 Required user model:
 
 ```python
+# my_custom_user.models.py
+
 from __future__ import unicode_literals
 
 from django.utils.translation import ugettext_lazy as _
