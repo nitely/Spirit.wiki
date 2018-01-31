@@ -5,7 +5,7 @@ Make sure you have a backup of your database and follow these steps:
 * Run `python manage.py makemigrations` there should be no new migrations for user, if there are, are you also upgrading the Django version? if so, DO NOT do that now, do it later.
 * Create your own custom user app. Should contain a `models.py` file (see required user model below) and an empty `migrations` package.
 * Add `AUTH_USER_MODEL = 'my_custom_user.User'` in settings.py.
-* Add the custom app to `INSTALLED_APPS`, i.e: `INSTALLED_APPS += ['my_custom_user']` (notice the plus/concat sign
+* Add the custom app to `INSTALLED_APPS`, i.e: `INSTALLED_APPS += ['my_custom_user']` (notice the plus/concat sign)
 * Run `python manage.py makemigrations`, there should be new migrations in the custom user app.
 * Run `python manage.py migrate --fake-initial my_custom_user` where `my_custom_user` is the name of the custom user app.
 * Run `python manage.py migrate --fake spirit_user 0007_auto_20161114_1536` this will skip a exception that prevents data loss (ie: for those who are not following these steps here).
