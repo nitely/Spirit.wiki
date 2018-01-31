@@ -9,7 +9,7 @@ Make sure you have a backup of your database and follow these steps:
 * Add the custom app to `INSTALLED_APPS`, i.e: `INSTALLED_APPS += ['my_custom_user']` (notice the plus/concat sign)
 * Run `python manage.py makemigrations`, there should be new migrations in the custom user app.
 * Run `python manage.py migrate --fake-initial my_custom_user` where `my_custom_user` is the name of the custom user app.
-* Run `python manage.py migrate --fake spirit_user 0007_auto_20161114_1536` this will skip a exception that prevents data loss (ie: for those who are not following these steps here).
+* Run `python manage.py migrate --fake spirit_user 0007_auto_20161114_1536` this will skip a exception that prevents data loss (ie: made it for those who are not following these steps here).
 * Run `python manage.py migrate --fake spirit_user 0008_auto_20161114_1707` this will skip the migration that removes the deprecated user model table.
 * Follow the upgrade steps.
 
