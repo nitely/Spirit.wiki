@@ -2,7 +2,6 @@ The `spirit_user.User` is removed in Spirit v0.5. This are the previous steps to
 
 Make sure you have a backup of your database and follow these steps:
 
-* Install Spirit 0.5.x
 * Make sure the Django version is the same as in v0.4.x, meaning Django 1.8. You may upgrade later on.
 * Create your own custom user app. Should contain a `models.py` file (see required user model below) and an empty `migrations` package.
 * Add `AUTH_USER_MODEL = 'my_custom_user.User'` in settings.py.
