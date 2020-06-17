@@ -1,4 +1,4 @@
-The `spirit_user.User` is removed in Spirit v0.5. Here are the steps to upgrade from v0.4 to v0.5 in case you have `AUTH_USER_MODEL = 'spirit_user.User'` defined from back in the day (Spirit v0.2).
+The `spirit_user.User` is removed in Spirit v0.5. If you have `AUTH_USER_MODEL = 'spirit_user.User'` defined from way back in the day (Spirit v0.2), you must follow this guide before upgrading from v0.4 to v0.5.
 
 Make sure you have a backup of your database and follow these steps:
 
