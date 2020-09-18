@@ -1,5 +1,7 @@
 # Upgrading
 
+Do not skip minor versions! If you are on Spirit v0.1, upgrade to v0.2, then to v0.3, and then to v0.4. You may skip patch versions. Check the changelog for more information about what changed from one version to the next one.
+
 ## From v0.4.x to v0.4.x+ (patch versions)
 
 > **Warning!**  
